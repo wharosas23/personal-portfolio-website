@@ -684,20 +684,34 @@ html{
         grid-template-columns: 1fr;
         gap: 25px;
     }
+}
+/* Mobile responsiveness */
+@media screen and (max-width: 768px) {
 
-    /* Contact */
-    #contact {
-        width: 92%;
-        padding: 25px 18px;
-        margin: 55px auto;
+    .skills-section {
+        padding: 0 15px;
     }
 
-    .contact-form input,
-    .contact-form textarea {
-        font-size: 16px;
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .skill-card {
+        width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .skill-card h4 {
+        font-size: 17px;
+    }
+
+    .skill-card p {
+        font-size: 14px;
     }
 }
-
 @media (max-width: 768px) {
     .about-container {
         flex-direction: column;
@@ -718,5 +732,32 @@ html{
 @media (max-width: 550px) {
     .skills-grid {
         grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .certification-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 25px 18px;
+        gap: 20px;
+    }
+
+    .certification-card img {
+        width: 130px;
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .certification-card h3 {
+        font-size: 18px;
+    }
+
+    .certification-card p {
+        font-size: 14px;
+        line-height: 1.6;
     }
 }
