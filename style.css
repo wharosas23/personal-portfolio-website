@@ -108,13 +108,6 @@ button {
   color:var(--surface);
   background:var(--glass)
 }
-/* .menu-btn{
-  display:none;
-  background:none;
-  border:0;
-  color:var(--muted);
-  font-size:20px
-} */
 
 html{
   scroll-behavior:smooth;
@@ -138,7 +131,7 @@ html{
     margin: 25px auto;
     padding: 40px 60px;
 
-    background-image: url("images/banner.jpg");
+    background-image: url("images/banner-portfolio.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -264,6 +257,57 @@ html{
   padding: 0 30px;
 }
 
+.subsection-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.subsection-heading h3 {
+    font-size: 24px;
+    color: #8e44ad;
+    margin: 0;
+}
+
+.section-icon {
+    width: 45px;
+    height: 45px;
+    background: #8e44ad;
+    color: white;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.intro-text,
+.hobbies-text {
+    text-align: left;
+    padding-left: 60px;
+    max-width: 1150px;
+}
+
+.intro-text p,
+.hobbies-text p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.about-divider {
+    width: 100%;
+    height: 2px;
+    background: rgba(142, 68, 173, 0.15);
+    border: none;
+    margin: 30px 0;
+}
+
 .skills-section {
     margin-top: 30px;
 }
@@ -276,8 +320,11 @@ html{
 
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 18px;
+    grid-template-columns: repeat(2, 2fr);
+    gap: 30px 25px;
+    margin: 0;
+    padding: 0px 50px;
+    align-items: center;
 }
 
 .skill-card {
@@ -288,33 +335,29 @@ html{
     background: rgba(255, 255, 255, 0.45);
     border: 1px solid rgba(142, 68, 173, 0.25);
     border-radius: 18px;
+    width: 85%;
 
-    padding: 20px 15px;
+    padding: 18px 20px;
 
     transition: transform 0.3s ease,
                 box-shadow 0.3s ease;
 }
 
 .skill-card i {
-    font-size: 25px;
+    font-size: 30px;
     color: #8e44ad;
 }
 
 .skill-card h4 {
     color: #8e44ad;
-    font-size: 17px;
+    font-size: 19px;
     margin-bottom: 6px;
 }
 
 .skill-card p {
     color: #333;
-    font-size: 15px;
+    font-size: 18px;
     margin: 0;
-}
-
-.skill-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 18px rgba(80, 40, 90, 0.12);
 }
 
 .projects-grid {
