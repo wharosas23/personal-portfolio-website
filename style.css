@@ -469,7 +469,7 @@ html{
 
 .certifications-section {
   margin-top: 50px;
-  padding: 30px 40px;
+  padding: 20px 40px;
 }
 
 .certification-card {
@@ -542,6 +542,76 @@ html{
 
   color:#222;
 } */
+
+
+/* EXPERIENCE SECTION */
+
+.experience-card {
+    width: 100%;
+     background:linear-gradient(
+    180deg,
+    #e7d5ea 0%,
+    #f2e6f5 100%
+  );
+    border: 1px solid rgba(142, 68, 173, 0.2);
+    border-radius: 25px;
+
+    padding: 35px 40px;
+    margin-top: 25px;
+
+    box-shadow: 0 10px 25px rgba(80, 40, 90, 0.10);
+    text-align: left;
+}
+
+/* Job heading and details */
+
+.experience-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.experience-header h3 {
+    color: #8e44ad;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.experience-header h4 {
+    font-size: 17px;
+    font-weight: 500;
+    color: #555;
+}
+
+/* Dates and location */
+
+.experience-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 5px;
+
+    color: #777;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* Bullet points */
+
+.experience-bullets {
+    padding-left: 22px;
+    margin-top: 15px;
+}
+
+.experience-bullets li {
+    color: #333;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
 
 /* TABLETS */
 @media screen and (max-width: 900px) {
