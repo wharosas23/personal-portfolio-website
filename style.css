@@ -376,12 +376,14 @@ html{
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 60px;
+  gap: 30px;
   margin-top: 25px;
+  align-items: stretch;
 }
 
 .project {
   width: 100%;
+  height: 480px;
   overflow: hidden;
   border-radius: 28px;
   background: white;
@@ -398,6 +400,7 @@ html{
 
 .project-media {
   height: 190px;
+  flex-shrink: 0;
   background: linear-gradient(
     90deg,
     rgba(108,92,231,0.18),
@@ -413,6 +416,10 @@ html{
 
 .project-body {
   padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
 }
 
 .project-body h4{
@@ -421,19 +428,25 @@ html{
   margin-bottom: 12px;
 }
 
+.project-body p {
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+}
+
 .proj-actions {
   display: flex;
   gap: 20px;
   margin-top: 25px;
 }
 
-#contact {
+/* #contact {
   max-width: 700px;
   margin: 90px auto;
   padding: 35px;
   border-radius: 28px;
   background: white;
-}
+} */
 
 .project-media img{
   width:100%;
@@ -456,7 +469,8 @@ html{
   display:flex;
   flex-wrap:wrap;
   gap:8px;
-  margin-top:8px
+  margin-top:auto;
+  padding-top:15px;
 }
 .chip{background:var(--glass);
   padding:8px 12px;
